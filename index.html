@@ -38,6 +38,7 @@ button{cursor:pointer;background:none;border:none}
 .sidebar__marca{padding:1.6rem 1.5rem 1.35rem;border-bottom:1px solid var(--carvao-borda);display:flex;align-items:center;gap:.85rem}
 .sidebar__brasao{width:44px;height:54px;flex-shrink:0}
 .sidebar__brasao img,.sidebar__brasao .marca-fallback{width:100%;height:100%;object-fit:contain}
+.chip-logo{background:var(--papel-quente);border:1px solid var(--ouro-filete);padding:3px;border-radius:2px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .sidebar__marca-texto{display:flex;flex-direction:column;gap:.15rem;min-width:0}
 .sidebar__nome{font-family:var(--fonte-editorial);font-size:.9rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;line-height:1.15}
 .sidebar__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:.72rem;color:var(--ouro-envelhecido);line-height:1.2}
@@ -165,7 +166,7 @@ button{cursor:pointer;background:none;border:none}
 .cartao-publicacao__titulo{font-family:var(--fonte-editorial);font-size:1.2rem;line-height:1.3;color:var(--azul-prussia)}
 .cartao-publicacao__resumo{font-size:.86rem;color:var(--texto-secundario);flex-grow:1}
 .cartao-publicacao__rodape{padding-top:.75rem;border-top:1px solid var(--papel-borda);display:flex;justify-content:space-between;align-items:center;gap:.7rem;font-size:.72rem;color:var(--azul-prussia);font-weight:600}
-.lume-view{background-color:var(--carvao);color:var(--papel-quente);border-radius:0;padding:clamp(2rem,4.5vw,3.5rem) clamp(1.35rem,3.5vw,2.75rem);position:relative;border:1px solid var(--carvao-borda)}
+.lume-view{background-color:var(--carvao);color:var(--papel-quente);padding:clamp(2rem,4.5vw,3.5rem) clamp(1.35rem,3.5vw,2.75rem);position:relative;border:1px solid var(--carvao-borda)}
 .lume-view::before{content:"";position:absolute;inset:0;border:1px solid var(--ouro-filete);pointer-events:none;opacity:.35}
 .lume-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(1.75rem,5vw,4rem);align-items:center}
 .lume-marca-bloco{display:flex;flex-direction:column;gap:1.5rem;min-width:0}
@@ -229,16 +230,90 @@ select.campo-controle{background-image:linear-gradient(45deg,transparent 50%,var
 .rodape__identidade{display:flex;align-items:center;gap:.8rem;margin-bottom:1rem;flex-wrap:wrap}
 .rodape__brasao{width:40px;height:48px}
 .rodape__brasao img,.rodape__brasao .marca-fallback{width:100%;height:100%;object-fit:contain}
-.rodape__brasao .marca-fallback{color:#fff;border-color:var(--ouro-filete);background-color:rgba(255,255,255,.05)}
 .rodape__nome{font-family:var(--fonte-editorial);font-size:.9rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff}
 .rodape__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:.76rem;color:var(--ouro-envelhecido)}
 .rodape__desc{font-size:.76rem;line-height:1.65;color:var(--texto-claro-suave);max-width:62ch}
 .overlay{position:fixed;inset:0;background-color:rgba(18,37,66,.55);backdrop-filter:blur(2px);z-index:1100;opacity:0;visibility:hidden;transition:opacity var(--t-media),visibility var(--t-media)}
 .overlay.ativo{opacity:1;visibility:visible}
+.ident-capa{text-align:center;padding:1rem 0 2.8rem;border-bottom:1px solid var(--papel-borda);margin-bottom:2.5rem}
+.ident-capa__brasao{width:clamp(120px,16vw,170px);margin:0 auto 1.5rem}
+.ident-capa__brasao img{width:100%;aspect-ratio:4/5;object-fit:contain}
+.ident-capa__nome{font-family:var(--fonte-editorial);font-size:clamp(1.4rem,3vw,2.1rem);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--azul-prussia)}
+.ident-capa__filete{width:64px;height:1px;background:var(--ouro-envelhecido);margin:1.1rem auto}
+.ident-capa__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:1.05rem;color:var(--azul-prussia)}
+.ident-bloco{padding-bottom:2.5rem;margin-bottom:2.5rem;border-bottom:1px solid var(--papel-borda)}
+.ident-bloco--final{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.ident-rotulo{display:block;font-size:.66rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza-tecnico);margin-bottom:.5rem}
+.ident-titulo{font-family:var(--fonte-editorial);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--azul-prussia);line-height:1.15;margin-bottom:.7rem}
+.ident-intro{font-size:.92rem;line-height:1.75;color:var(--texto-secundario);max-width:70ch;margin-bottom:1.6rem}
+.versoes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.versao-card{padding:1.6rem 1rem 1.2rem;display:flex;flex-direction:column;align-items:center;text-align:center;border:1px solid var(--papel-borda)}
+.versao-card--papel{background:#FAF9F6}
+.versao-card--azul{background:var(--azul-prussia)}
+.versao-card--branco{background:#fff}
+.versao-card__brasao{width:clamp(80px,10vw,110px);margin-bottom:1.2rem}
+.versao-card__brasao img{width:100%;aspect-ratio:4/5;object-fit:contain}
+.versao-card__nome{font-family:var(--fonte-editorial);font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--azul-prussia);margin-bottom:.35rem}
+.versao-card--azul .versao-card__nome{color:#fff}
+.versao-card__legenda{font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza-tecnico)}
+.versao-card--azul .versao-card__legenda{color:var(--texto-claro-suave)}
+.assinatura-demo{display:flex;align-items:center;gap:1.1rem;padding:1.5rem 1.8rem;background:#FAF9F6;border:1px solid var(--papel-borda)}
+.assinatura-demo__brasao{width:64px;flex-shrink:0}
+.assinatura-demo__brasao img{width:100%;aspect-ratio:4/5;object-fit:contain}
+.assinatura-demo__nome{font-family:var(--fonte-editorial);font-size:1rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--azul-prussia)}
+.assinatura-demo__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:.86rem;color:var(--azul-prussia);margin-top:.15rem}
+.reducao-demo{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:2.2rem;padding:2rem 1rem;background:#FAF9F6;border:1px solid var(--papel-borda)}
+.reducao-item{display:flex;flex-direction:column;align-items:center;gap:.6rem}
+.reducao-item img{width:auto}
+.reducao-item span{font-size:.66rem;color:var(--cinza-tecnico);letter-spacing:.1em}
+.paleta-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-bottom:1.25rem}
+.paleta-item{border:1px solid var(--papel-borda);background:#fff}
+.paleta-cor{height:110px}
+.paleta-info{padding:.85rem .95rem}
+.paleta-nome{font-family:var(--fonte-editorial);font-size:1rem;font-weight:600;color:var(--azul-prussia)}
+.paleta-hex{font-size:.72rem;color:var(--cinza-tecnico);margin:.25rem 0 .4rem;letter-spacing:.06em}
+.paleta-desc{font-size:.72rem;color:var(--texto-secundario);line-height:1.45}
+.paleta-barra{display:flex;height:10px;border:1px solid var(--papel-borda);margin-bottom:.4rem}
+.paleta-barra-legendas{display:flex;font-size:.64rem;color:var(--cinza-tecnico);letter-spacing:.08em}
+.paleta-barra-legendas span{padding-right:.4rem}
+.tipo-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.tipo-card{border:1px solid var(--papel-borda);background:#FAF9F6;padding:1.75rem}
+.tipo-aa{font-size:4rem;line-height:1;color:var(--azul-prussia);margin-bottom:1rem}
+.tipo-legenda{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza-tecnico);margin-bottom:1rem}
+.tipo-rule{border:none;border-top:1px solid var(--papel-borda);margin:0 0 1rem}
+.tipo-amostra{font-size:1.25rem;font-weight:600;color:var(--azul-prussia);margin-bottom:.45rem}
+.tipo-desc{font-size:.8rem;color:var(--texto-secundario)}
+.tipo-rotulo{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza-tecnico);margin-top:.7rem}
+.aplicacoes-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.app-demo{padding:1.5rem;background:#E9E5DC;border:1px solid var(--papel-borda);display:flex;align-items:center;justify-content:center}
+.app-demo--rede{grid-column:1/-1;padding:2rem}
+.app-timbrado{background:#fff;width:100%;max-width:300px;padding:1.3rem 1.4rem 1.1rem;box-shadow:0 2px 12px rgba(27,54,93,.08);aspect-ratio:210/297;display:flex;flex-direction:column}
+.app-timbrado__topo{display:flex;align-items:flex-start;gap:.6rem;margin-bottom:1.4rem}
+.app-timbrado__marca{font-family:var(--fonte-editorial);font-size:.58rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--azul-prussia);padding-top:.55rem}
+.app-timbrado__titulo{font-family:var(--fonte-editorial);font-size:1rem;color:var(--azul-prussia);margin-bottom:1rem}
+.app-barra{height:8px;background:#E6E3DC;margin-bottom:.5rem;width:100%}
+.app-timbrado__rodape{margin-top:auto}
+.app-timbrado__rule{height:1px;background:var(--ouro-envelhecido);margin-bottom:.5rem;width:100%}
+.app-timbrado__legenda{font-size:.52rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza-tecnico)}
+.app-cartao{width:100%;max-width:360px;aspect-ratio:90/50;display:flex;flex-direction:column;box-shadow:0 2px 12px rgba(27,54,93,.1)}
+.app-cartao__frente{flex:1;background:var(--azul-prussia);display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem}
+.app-cartao__texto{display:flex;flex-direction:column;gap:.15rem}
+.app-cartao__nome{font-family:var(--fonte-editorial);font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;line-height:1.2}
+.app-cartao__pessoa{font-size:.56rem;color:var(--texto-claro-suave)}
+.app-cartao__funcao{font-size:.52rem;color:var(--cinza-tecnico)}
+.app-cartao__verso{flex:1;background:#FAF9F6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding:.9rem}
+.app-cartao__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:.7rem;color:var(--azul-prussia)}
+.app-cartao__marca{font-family:var(--fonte-editorial);font-size:.54rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--azul-prussia)}
+.app-rede{width:100%;max-width:320px;aspect-ratio:1/1;background:var(--azul-prussia);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;padding:1.5rem}
+.app-rede__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:1rem;color:#fff;text-align:center}
+.regras-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem 2.5rem;margin-top:1rem}
+.regra__titulo{font-family:var(--fonte-editorial);font-size:1.15rem;font-weight:600;color:var(--azul-prussia);margin-bottom:.35rem}
+.regra__texto{font-size:.86rem;line-height:1.7;color:var(--texto-secundario)}
+.ident-assinatura-final{margin-top:2.5rem;padding-top:1.4rem;border-top:1px solid var(--papel-borda);text-align:center;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cinza-tecnico)}
 @media (max-width:1080px){:root{--largura-sidebar:260px}.principios-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.snid-filtros{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.sidebar{position:fixed;top:0;left:0;bottom:0;width:min(84vw,320px);transform:translateX(-100%);transition:transform 380ms var(--ease);box-shadow:0 0 40px rgba(0,0,0,.35)}.sidebar.aberta{transform:translateX(0)}.menu-toggle{display:inline-flex}.inicio-hero,.grid-duas,.lume-grid,.estado-vazio__grid{grid-template-columns:minmax(0,1fr)}.inicio-hero__emblema{max-width:380px;margin-inline:auto;width:100%}.pilares-grid{grid-template-columns:minmax(0,1fr)}.pilar-atalho{border-right:none;border-bottom:1px solid var(--papel-borda)}.pilar-atalho:last-child{border-bottom:none}.estado-vazio__esquema{border-left:none;border-top:1px solid var(--papel-borda);padding-left:0;padding-top:1.25rem}}
-@media (max-width:640px){:root{--altura-topbar:58px}.topbar__tag{display:none}.view__cabecalho{flex-direction:column;align-items:flex-start;gap:.6rem}.controles-editoriais{align-items:stretch}.busca-editorial{min-width:100%}.lume-leituras{grid-template-columns:minmax(0,1fr);gap:.75rem}.snid-filtros{grid-template-columns:minmax(0,1fr)}.principios-grid{grid-template-columns:minmax(0,1fr)}.inicio-hero__acoes{flex-direction:column;align-items:stretch}.btn-inst{width:100%}.btn-lume{width:100%;justify-content:center}.rodape__base{flex-direction:column;align-items:flex-start;gap:.5rem}.breadcrumb{font-size:.62rem}}
-@media (max-width:400px){.inicio-hero__nome{font-size:1.7rem;letter-spacing:.06em}.filtros-categorias{gap:.3rem}.filtro-btn{font-size:.6rem;padding:.45rem .6rem}}
+@media (max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.sidebar{position:fixed;top:0;left:0;bottom:0;width:min(84vw,320px);transform:translateX(-100%);transition:transform 380ms var(--ease);box-shadow:0 0 40px rgba(0,0,0,.35)}.sidebar.aberta{transform:translateX(0)}.menu-toggle{display:inline-flex}.inicio-hero,.grid-duas,.lume-grid,.estado-vazio__grid,.versoes-grid,.tipo-grid,.aplicacoes-grid{grid-template-columns:minmax(0,1fr)}.inicio-hero__emblema{max-width:380px;margin-inline:auto;width:100%}.pilares-grid{grid-template-columns:minmax(0,1fr)}.pilar-atalho{border-right:none;border-bottom:1px solid var(--papel-borda)}.pilar-atalho:last-child{border-bottom:none}.estado-vazio__esquema{border-left:none;border-top:1px solid var(--papel-borda);padding-left:0;padding-top:1.25rem}}
+@media (max-width:640px){:root{--altura-topbar:58px}.topbar__tag{display:none}.view__cabecalho{flex-direction:column;align-items:flex-start;gap:.6rem}.controles-editoriais{align-items:stretch}.busca-editorial{min-width:100%}.lume-leituras{grid-template-columns:minmax(0,1fr);gap:.75rem}.snid-filtros{grid-template-columns:minmax(0,1fr)}.principios-grid{grid-template-columns:minmax(0,1fr)}.inicio-hero__acoes{flex-direction:column;align-items:stretch}.btn-inst{width:100%}.btn-lume{width:100%;justify-content:center}.rodape__base{flex-direction:column;align-items:flex-start;gap:.5rem}.breadcrumb{font-size:.62rem}.paleta-grid{grid-template-columns:1fr 1fr}.reducao-demo{gap:1.2rem}.regras-grid{grid-template-columns:1fr}}
+@media (max-width:400px){.inicio-hero__nome{font-size:1.7rem;letter-spacing:.06em}.filtros-categorias{gap:.3rem}.filtro-btn{font-size:.6rem;padding:.45rem .6rem}.ident-capa__nome{letter-spacing:.14em}}
 @media (hover:none) and (pointer:coarse){.sidebar__link{padding-block:.85rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.view{animation:none!important}.progresso-leitura{display:none}}
 @media print{.sidebar,.topbar,.overlay{display:none!important}.app{display:block}.view{display:block!important;page-break-after:always}}
@@ -249,7 +324,7 @@ select.campo-controle{background-image:linear-gradient(45deg,transparent 50%,var
 <div class="app">
 <aside class="sidebar" id="sidebar" aria-label="Menu institucional">
 <a href="#/inicio" class="sidebar__marca" aria-label="Colegiado Vereda — Início">
-<span class="marca-slot sidebar__brasao"><img src="patch/vereda/vereda-branca.png" alt="" width="44" height="54" decoding="async"><span class="marca-fallback" aria-hidden="true">CV</span></span>
+<span class="marca-slot sidebar__brasao chip-logo"><img src="patch/vereda/vereda-principal.png" alt="" width="44" height="54" decoding="async"><span class="marca-fallback" aria-hidden="true">CV</span></span>
 <span class="sidebar__marca-texto"><span class="sidebar__nome">Colegiado Vereda</span><span class="sidebar__slogan">O amanhã será obra nossa.</span></span>
 </a>
 <div class="sidebar__secao-titulo">Navegação</div>
@@ -260,6 +335,7 @@ select.campo-controle{background-image:linear-gradient(45deg,transparent 50%,var
 <a href="#/lume" class="sidebar__link" data-view-link="lume"><span class="sidebar__link-num">04</span><span>Auditoria Lume</span></a>
 <a href="#/biblioteca" class="sidebar__link" data-view-link="biblioteca"><span class="sidebar__link-num">05</span><span>Biblioteca Documental</span></a>
 <a href="#/historia" class="sidebar__link" data-view-link="historia"><span class="sidebar__link-num">06</span><span>História e Institucionalidade</span></a>
+<a href="#/identidade" class="sidebar__link" data-view-link="identidade"><span class="sidebar__link-num">07</span><span>Identidade Visual</span></a>
 </nav>
 <div class="sidebar__lume">
 <div class="sidebar__lume-topo">
@@ -458,11 +534,209 @@ select.campo-controle{background-image:linear-gradient(45deg,transparent 50%,var
 <div class="nota-institucional"><strong>Nota sobre registros históricos:</strong> em conformidade com a diretriz editorial do portal, não são antecipadas datas de fundação, realizações ou códigos documentais ainda não formalizados. O acervo histórico será incorporado progressivamente na Biblioteca Documental.</div>
 </div>
 </section>
+<section class="view" id="view-identidade" data-view="identidade" data-titulo="Identidade Visual">
+<div class="view__inner">
+<div class="view__cabecalho"><div><span class="rotulo">07 · Marca Institucional</span><h1 class="view__titulo">Identidade Visual</h1></div><span class="view__indice">VRD · MANUAL</span></div>
+<div class="ident-capa">
+<div class="marca-slot ident-capa__brasao"><img src="patch/vereda/vereda-principal.png" alt="Brasão oficial do Colegiado Vereda" width="340" height="425" loading="lazy" decoding="async"><span class="marca-fallback" aria-hidden="true">CV</span></div>
+<h2 class="ident-capa__nome">Colegiado Vereda</h2>
+<div class="ident-capa__filete" aria-hidden="true"></div>
+<p class="ident-capa__slogan">O amanhã será obra nossa.</p>
+</div>
+<div class="ident-bloco">
+<span class="ident-rotulo">Versões</span>
+<h2 class="ident-titulo">Uma marca, três leituras</h2>
+<p class="ident-intro">A versão positiva é a principal. A negativa serve a fundos azuis e a monocromática, a impressão em uma cor, faxes e carimbos.</p>
+<div class="versoes-grid">
+<div class="versao-card versao-card--papel">
+<div class="marca-slot versao-card__brasao"><img src="patch/vereda/vereda-principal.png" alt="Versão positiva sobre papel" loading="lazy" decoding="async"></div>
+<div class="versao-card__nome">Colegiado Vereda</div>
+<div class="versao-card__legenda">Positiva · Sobre Papel</div>
+</div>
+<div class="versao-card versao-card--azul">
+<div class="marca-slot versao-card__brasao"><img src="patch/vereda/vereda-branca.png" alt="Versão negativa sobre azul" loading="lazy" decoding="async"></div>
+<div class="versao-card__nome">Colegiado Vereda</div>
+<div class="versao-card__legenda">Negativa · Sobre Azul</div>
+</div>
+<div class="versao-card versao-card--branco">
+<div class="marca-slot versao-card__brasao"><img src="patch/vereda/vereda-preta.png" alt="Versão monocromática" loading="lazy" decoding="async"></div>
+<div class="versao-card__nome">Colegiado Vereda</div>
+<div class="versao-card__legenda">Monocromática · Uma Cor</div>
+</div>
+</div>
+</div>
+<div class="ident-bloco">
+<span class="ident-rotulo">Assinatura horizontal</span>
+<h2 class="ident-titulo">Para cabeçalhos e rodapés</h2>
+<p class="ident-intro">Use quando o espaço for largo e baixo, como cabeçalhos de documentos, assinaturas de e-mail e rodapés de site.</p>
+<div class="assinatura-demo">
+<div class="marca-slot assinatura-demo__brasao"><img src="patch/vereda/vereda-principal.png" alt="" loading="lazy" decoding="async"></div>
+<div>
+<div class="assinatura-demo__nome">Colegiado Vereda</div>
+<div class="assinatura-demo__slogan">O amanhã será obra nossa.</div>
+</div>
+</div>
+</div>
+<div class="ident-bloco">
+<span class="ident-rotulo">Redução</span>
+<h2 class="ident-titulo">Legível do cartaz ao favicon</h2>
+<p class="ident-intro">Os galhos e a lua mantêm o traço mínimo em tamanhos pequenos. Abaixo, o brasão em quatro tamanhos reais.</p>
+<div class="reducao-demo">
+<div class="reducao-item"><img src="patch/vereda/vereda-simbolo.png" alt="" style="height:180px" loading="lazy" decoding="async"><span>180 px</span></div>
+<div class="reducao-item"><img src="patch/vereda/vereda-simbolo.png" alt="" style="height:96px" loading="lazy" decoding="async"><span>96 px</span></div>
+<div class="reducao-item"><img src="patch/vereda/vereda-simbolo.png" alt="" style="height:48px" loading="lazy" decoding="async"><span>48 px</span></div>
+<div class="reducao-item"><img src="patch/vereda/vereda-simbolo.png" alt="" style="height:24px" loading="lazy" decoding="async"><span>24 px</span></div>
+</div>
+</div>
+<div class="ident-bloco">
+<span class="ident-rotulo">Cor</span>
+<h2 class="ident-titulo">Paleta institucional</h2>
+<p class="ident-intro">Azul da Prússia domina, o papel quente dá respiro, o carvão sustenta o texto e o ouro aparece só em filetes e na lua.</p>
+<div class="paleta-grid">
+<div class="paleta-item">
+<div class="paleta-cor" style="background:#1B365D"></div>
+<div class="paleta-info">
+<div class="paleta-nome">Azul da Prússia</div>
+<div class="paleta-hex">#1B365D</div>
+<div class="paleta-desc">Escudo e títulos. Cor principal.</div>
+</div>
+</div>
+<div class="paleta-item">
+<div class="paleta-cor" style="background:#F7F6F2;border-bottom:1px solid var(--papel-borda)"></div>
+<div class="paleta-info">
+<div class="paleta-nome">Papel quente</div>
+<div class="paleta-hex">#F7F6F2</div>
+<div class="paleta-desc">Fundo e campo da árvore na negativa.</div>
+</div>
+</div>
+<div class="paleta-item">
+<div class="paleta-cor" style="background:#181A1B"></div>
+<div class="paleta-info">
+<div class="paleta-nome">Carvão</div>
+<div class="paleta-hex">#181A1B</div>
+<div class="paleta-desc">Textos corridos e monocromia.</div>
+</div>
+</div>
+<div class="paleta-item">
+<div class="paleta-cor" style="background:#B69A67"></div>
+<div class="paleta-info">
+<div class="paleta-nome">Ouro envelhecido</div>
+<div class="paleta-hex">#B69A67</div>
+<div class="paleta-desc">Lua, filetes e bordas.</div>
+</div>
+</div>
+</div>
+<div class="paleta-barra" aria-label="Proporção das cores">
+<div style="flex:55;background:#1B365D"></div>
+<div style="flex:30;background:#F7F6F2"></div>
+<div style="flex:10;background:#181A1B"></div>
+<div style="flex:5;background:#B69A67"></div>
+</div>
+<div class="paleta-barra-legendas">
+<span style="flex:55">Azul 55%</span>
+<span style="flex:30">Papel 30%</span>
+<span style="flex:10">Carvão 10%</span>
+<span style="flex:5">Ouro 5%</span>
+</div>
+</div>
+<div class="ident-bloco">
+<span class="ident-rotulo">Tipografia</span>
+<h2 class="ident-titulo">Serifa para a voz, sans para o texto</h2>
+<p class="ident-intro">Playfair Display dá o caráter editorial e institucional aos títulos e ao nome. Montserrat cuida do texto corrido, das legendas e dos dados, com boa leitura em tela e impressão.</p>
+<div class="tipo-grid">
+<div class="tipo-card">
+<div class="tipo-aa" style="font-family:'Playfair Display',serif">Aa</div>
+<div class="tipo-legenda">Playfair Display · Títulos e nome</div>
+<hr class="tipo-rule">
+<div class="tipo-amostra" style="font-family:'Playfair Display',serif">Relatório anual</div>
+<div class="tipo-desc">Títulos, nome institucional e citações.</div>
+</div>
+<div class="tipo-card">
+<div class="tipo-aa" style="font-family:'Montserrat',sans-serif">Aa</div>
+<div class="tipo-legenda">Montserrat · Texto e dados</div>
+<hr class="tipo-rule">
+<div class="tipo-amostra" style="font-family:'Montserrat',sans-serif">Dados e legendas</div>
+<div class="tipo-desc">Textos corridos, tabelas, legendas e interface.</div>
+<div class="tipo-rotulo">Rótulo em caixa alta</div>
+</div>
+</div>
+</div>
+<div class="ident-bloco">
+<span class="ident-rotulo">Aplicações</span>
+<h2 class="ident-titulo">Na prática</h2>
+<p class="ident-intro">Papel timbrado, cartão de visita e uma publicação para redes, todos com a mesma lógica: azul como base, papel quente como respiro e ouro em detalhes.</p>
+<div class="aplicacoes-grid">
+<div class="app-demo app-demo--papel">
+<div class="app-timbrado">
+<div class="app-timbrado__topo">
+<img src="patch/vereda/vereda-principal.png" alt="" style="height:42px" loading="lazy" decoding="async">
+<div class="app-timbrado__marca">Colegiado Vereda</div>
+</div>
+<div class="app-timbrado__titulo">Documento institucional</div>
+<div class="app-barra"></div>
+<div class="app-barra" style="width:92%"></div>
+<div class="app-barra" style="width:82%"></div>
+<div class="app-barra" style="width:70%"></div>
+<div class="app-timbrado__rodape">
+<div class="app-timbrado__rule"></div>
+<div class="app-timbrado__legenda">O amanhã será obra nossa.</div>
+</div>
+</div>
+</div>
+<div class="app-demo app-demo--cartao">
+<div class="app-cartao">
+<div class="app-cartao__frente">
+<img src="patch/vereda/vereda-branca.png" alt="" style="height:64px" loading="lazy" decoding="async">
+<div class="app-cartao__texto">
+<div class="app-cartao__nome">Colegiado Vereda</div>
+<div class="app-cartao__pessoa">Nome do integrante</div>
+<div class="app-cartao__funcao">Função · contato</div>
+</div>
+</div>
+<div class="app-cartao__verso">
+<div class="app-cartao__slogan">O amanhã será obra nossa.</div>
+<div class="app-cartao__marca">Colegiado Vereda</div>
+</div>
+</div>
+</div>
+<div class="app-demo app-demo--rede">
+<div class="app-rede">
+<img src="patch/vereda/vereda-branca.png" alt="" style="height:140px" loading="lazy" decoding="async">
+<div class="app-rede__slogan">O amanhã será obra nossa.</div>
+</div>
+</div>
+</div>
+</div>
+<div class="ident-bloco ident-bloco--final">
+<span class="ident-rotulo">Regras de uso</span>
+<h2 class="ident-titulo">Para manter a marca inteira</h2>
+<div class="regras-grid">
+<div class="regra">
+<h3 class="regra__titulo">Espaço livre</h3>
+<p class="regra__texto">Deixe ao redor do brasão um espaço igual à largura da lua. Nenhum texto ou imagem entra nessa margem.</p>
+</div>
+<div class="regra">
+<h3 class="regra__titulo">Tamanho mínimo</h3>
+<p class="regra__texto">O brasão isolado não deve ser usado abaixo de 24 px de altura. Com o nome, mantenha pelo menos 120 px de largura.</p>
+</div>
+<div class="regra">
+<h3 class="regra__titulo">Cores</h3>
+<p class="regra__texto">Use somente as cores da paleta, sem gradientes, sombras ou contornos extras. Para uma cor só, use a versão monocromática.</p>
+</div>
+<div class="regra">
+<h3 class="regra__titulo">Proporções</h3>
+<p class="regra__texto">Não distorça, não gire e não troque a posição da lua. A árvore fica sempre no canto esquerdo do escudo.</p>
+</div>
+</div>
+<div class="ident-assinatura-final">Colegiado Vereda · O amanhã será obra nossa.</div>
+</div>
+</div>
+</section>
 </main>
 <footer class="rodape">
 <div class="rodape__inner">
 <div class="rodape__identidade">
-<span class="marca-slot rodape__brasao"><img src="patch/vereda/vereda-branca.png" alt="" width="40" height="48" loading="lazy" decoding="async"><span class="marca-fallback" aria-hidden="true">CV</span></span>
+<span class="marca-slot rodape__brasao chip-logo"><img src="patch/vereda/vereda-principal.png" alt="" width="40" height="48" loading="lazy" decoding="async"><span class="marca-fallback" aria-hidden="true">CV</span></span>
 <div><div class="rodape__nome">Colegiado Vereda</div><div class="rodape__slogan">O amanhã será obra nossa.</div></div>
 </div>
 <p class="rodape__desc">Instituição de pensamento, formulação de ideias, produção intelectual e atuação pública. Estrutura integrada à Unidade Técnica de Investigação, Auditoria, Inteligência e Diagnóstico.</p>
@@ -472,6 +746,7 @@ select.campo-controle{background-image:linear-gradient(45deg,transparent 50%,var
 <a href="#/lume" data-view-link="lume">Auditoria Lume</a>
 <a href="#/biblioteca" data-view-link="biblioteca">Biblioteca Documental</a>
 <a href="#/historia" data-view-link="historia">História</a>
+<a href="#/identidade" data-view-link="identidade">Identidade Visual</a>
 <a href="https://github.com/noahcodeur/colegiado-vereda" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 </div>
 <div class="rodape__base">
@@ -486,7 +761,7 @@ select.campo-controle{background-image:linear-gradient(45deg,transparent 50%,var
 (function(){'use strict';
 var anoEl=document.getElementById('ano-atual');if(anoEl)anoEl.textContent=String(new Date().getFullYear());
 document.querySelectorAll('.marca-slot img').forEach(function(img){function falhar(){var slot=img.closest('.marca-slot');if(slot)slot.classList.add('sem-imagem')}if(img.complete&&img.naturalWidth===0)falhar();img.addEventListener('error',falhar)});
-var VIEWS_VALIDAS=['inicio','instituicao','publicacoes','lume','biblioteca','historia'];
+var VIEWS_VALIDAS=['inicio','instituicao','publicacoes','lume','biblioteca','historia','identidade'];
 var views=document.querySelectorAll('.view');
 var linksSidebar=document.querySelectorAll('.sidebar__link[data-view-link]');
 var linksView=document.querySelectorAll('[data-view-link]');
