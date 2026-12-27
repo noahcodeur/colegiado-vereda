@@ -1,1 +1,547 @@
-
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#1B365D">
+<meta name="description" content="Portal oficial do Colegiado Vereda — instituição de pensamento, formulação de ideias, produção intelectual e atuação pública. Núcleo técnico integrado: Auditoria Lume.">
+<meta name="author" content="Colegiado Vereda">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Colegiado Vereda · O amanhã será obra nossa.">
+<meta property="og:description" content="Instituição dedicada ao pensamento, formulação de ideias, produção intelectual e atuação pública. Unidade Técnica Integrada: Auditoria Lume.">
+<meta property="og:locale" content="pt_BR">
+<title>Colegiado Vereda · O amanhã será obra nossa.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Open+Sans:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="patch/vereda/vereda-simbolo.png">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Colegiado Vereda","slogan":"O amanhã será obra nossa.","description":"Instituição de pensamento, formulação de ideias, produção intelectual e atuação pública, integrada à Auditoria Lume.","url":"https://noahcodeur.github.io/colegiado-vereda/"}</script>
+<style>
+:root{--azul-prussia:#1B365D;--papel-quente:#F7F6F2;--carvao:#181A1B;--ouro-envelhecido:#B69A67;--cinza-tecnico:#85898D;--azul-profundo:#122542;--papel-borda:rgba(27,54,93,.16);--papel-borda-forte:rgba(27,54,93,.30);--ouro-filete:rgba(182,154,103,.55);--carvao-borda:rgba(247,246,242,.15);--texto-secundario:#3D4A5C;--texto-claro:#F7F6F2;--texto-claro-suave:#C8CDD4;--fonte-editorial:'Playfair Display',Georgia,'Times New Roman',serif;--fonte-institucional:'Montserrat',-apple-system,BlinkMacSystemFont,sans-serif;--fonte-corpo-lume:'Open Sans','Montserrat',sans-serif;--largura-container:1180px;--largura-leitura:68ch;--largura-sidebar:288px;--altura-topbar:64px;--ease:cubic-bezier(.22,1,.36,1);--t-rapida:180ms var(--ease);--t-media:320ms var(--ease);--t-lenta:700ms var(--ease)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;background-color:var(--papel-quente);color:var(--carvao);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font-family:var(--fonte-institucional);background-color:var(--papel-quente);color:var(--carvao);line-height:1.65;overflow-x:hidden;min-height:100dvh}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none;transition:color var(--t-rapida),border-color var(--t-rapida),background-color var(--t-rapida)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none}
+:focus-visible{outline:2px solid var(--ouro-envelhecido);outline-offset:3px;border-radius:1px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--azul-prussia);color:#fff;padding:.85rem 1.25rem;z-index:9999;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+.skip-link:focus{left:1rem;top:1rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.app{display:grid;grid-template-columns:var(--largura-sidebar) minmax(0,1fr);min-height:100dvh}
+.sidebar{position:sticky;top:0;height:100dvh;background-color:var(--azul-profundo);color:var(--papel-quente);border-right:1px solid var(--ouro-filete);display:flex;flex-direction:column;overflow-y:auto;z-index:1200;scrollbar-width:thin;scrollbar-color:rgba(182,154,103,.4) transparent}
+.sidebar::-webkit-scrollbar{width:4px}
+.sidebar::-webkit-scrollbar-thumb{background:rgba(182,154,103,.4)}
+.sidebar__marca{padding:1.6rem 1.5rem 1.35rem;border-bottom:1px solid var(--carvao-borda);display:flex;align-items:center;gap:.85rem}
+.sidebar__brasao{width:44px;height:54px;flex-shrink:0}
+.sidebar__brasao img,.sidebar__brasao .marca-fallback{width:100%;height:100%;object-fit:contain}
+.sidebar__marca-texto{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.sidebar__nome{font-family:var(--fonte-editorial);font-size:.9rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;line-height:1.15}
+.sidebar__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:.72rem;color:var(--ouro-envelhecido);line-height:1.2}
+.sidebar__secao-titulo{padding:1.35rem 1.5rem .55rem;font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cinza-tecnico)}
+.sidebar__nav{padding:0 .75rem;display:flex;flex-direction:column;gap:2px}
+.sidebar__link{display:flex;align-items:center;gap:.75rem;padding:.72rem .85rem;font-size:.78rem;font-weight:500;letter-spacing:.05em;color:var(--texto-claro-suave);border-left:2px solid transparent;transition:background-color var(--t-rapida),color var(--t-rapida),border-color var(--t-rapida),padding-left var(--t-rapida);position:relative}
+.sidebar__link:hover{background-color:rgba(255,255,255,.05);color:#fff;padding-left:1.05rem}
+.sidebar__link[aria-current="page"]{background-color:rgba(182,154,103,.12);color:#fff;border-left-color:var(--ouro-envelhecido)}
+.sidebar__link-num{font-family:var(--fonte-editorial);font-size:.72rem;color:var(--ouro-envelhecido);opacity:.85;flex-shrink:0;min-width:22px}
+.sidebar__link[aria-current="page"] .sidebar__link-num{opacity:1}
+.sidebar__lume{margin-top:auto;padding:1.25rem 1.5rem 1.4rem;border-top:1px solid var(--carvao-borda);display:flex;flex-direction:column;gap:.65rem}
+.sidebar__lume-topo{display:flex;align-items:center;gap:.7rem}
+.sidebar__lume-simbolo{width:34px;height:34px;flex-shrink:0}
+.sidebar__lume-simbolo img,.sidebar__lume-simbolo .marca-fallback{width:100%;height:100%;object-fit:contain}
+.sidebar__lume-nome{font-family:var(--fonte-institucional);font-size:.85rem;font-weight:700;letter-spacing:.16em;color:#fff}
+.sidebar__lume-unidade{font-size:.62rem;letter-spacing:.08em;color:var(--cinza-tecnico);line-height:1.5;text-transform:uppercase}
+.sidebar__lume-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro-envelhecido);margin-top:.25rem;transition:color var(--t-rapida),gap var(--t-rapida)}
+.sidebar__lume-link:hover{color:#fff;gap:.6rem}
+.sidebar__rodape-info{padding:0 1.5rem 1.25rem;font-size:.6rem;letter-spacing:.1em;color:var(--cinza-tecnico);text-transform:uppercase;line-height:1.6}
+.principal{display:flex;flex-direction:column;min-width:0;position:relative}
+.topbar{position:sticky;top:0;z-index:900;background-color:rgba(247,246,242,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--papel-borda);min-height:var(--altura-topbar);display:flex;align-items:center;transition:box-shadow var(--t-media)}
+.topbar.rolado{box-shadow:0 8px 24px rgba(27,54,93,.07)}
+.topbar__inner{width:100%;max-width:var(--largura-container);margin-inline:auto;padding:.6rem clamp(1.1rem,3.5vw,2.6rem);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.topbar__esquerda{display:flex;align-items:center;gap:.85rem;min-width:0}
+.menu-toggle{display:none;align-items:center;gap:.5rem;font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--azul-prussia);border:1px solid var(--papel-borda-forte);padding:.55rem .75rem;min-height:42px;transition:background-color var(--t-rapida),color var(--t-rapida)}
+.menu-toggle:hover{background-color:var(--azul-prussia);color:var(--papel-quente)}
+.menu-toggle:hover .menu-toggle__icone span{background-color:var(--papel-quente)}
+.menu-toggle__icone{display:inline-flex;flex-direction:column;gap:4px;width:15px}
+.menu-toggle__icone span{display:block;height:1.5px;background-color:var(--azul-prussia);transition:background-color var(--t-rapida)}
+.breadcrumb{display:flex;align-items:center;gap:.45rem;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--texto-secundario);min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.breadcrumb__raiz{color:var(--azul-prussia);font-weight:600}
+.breadcrumb__sep{color:var(--ouro-envelhecido)}
+.breadcrumb__atual{color:var(--texto-secundario);font-weight:500;overflow:hidden;text-overflow:ellipsis}
+.topbar__direita{display:flex;align-items:center;gap:.75rem;flex-shrink:0}
+.topbar__tag{font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--azul-prussia);padding:.3rem .55rem;border:1px solid var(--papel-borda-forte);white-space:nowrap}
+.progresso-leitura{position:absolute;left:0;right:0;bottom:-1px;height:2px;background-color:var(--ouro-envelhecido);transform:scaleX(0);transform-origin:left center;transition:transform 120ms linear;pointer-events:none}
+.views{flex:1;position:relative}
+.view{display:none;padding:clamp(2rem,5vw,4.5rem) 0 clamp(3rem,6vw,5.5rem);animation:entrarView 480ms var(--ease) both}
+.view.ativa{display:block}
+@keyframes entrarView{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.view__inner{width:100%;max-width:var(--largura-container);margin-inline:auto;padding-inline:clamp(1.1rem,3.5vw,2.6rem)}
+.rotulo{font-family:var(--fonte-institucional);font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--azul-prussia);display:inline-flex;align-items:center;gap:.65rem}
+.rotulo::before{content:"";display:inline-block;width:18px;height:1px;background-color:var(--ouro-envelhecido);flex-shrink:0}
+.rotulo--claro{color:var(--ouro-envelhecido)}
+.rotulo--claro::before{background-color:var(--ouro-envelhecido)}
+.view__titulo{font-family:var(--fonte-editorial);font-weight:600;font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.12;color:var(--azul-prussia);letter-spacing:-.01em;margin-top:.55rem}
+.view__cabecalho{padding-bottom:1.35rem;margin-bottom:clamp(1.8rem,3.5vw,2.75rem);border-bottom:1px solid var(--papel-borda);display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap}
+.view__indice{font-family:var(--fonte-editorial);font-size:.9rem;color:var(--ouro-envelhecido);letter-spacing:.08em;flex-shrink:0}
+.subtitulo-editorial{font-family:var(--fonte-editorial);font-style:italic;font-size:clamp(1.05rem,1.8vw,1.35rem);color:var(--azul-prussia);line-height:1.45}
+.texto-corpo{font-family:var(--fonte-institucional);font-size:.94rem;line-height:1.78;color:var(--texto-secundario);max-width:var(--largura-leitura)}
+.texto-corpo+.texto-corpo{margin-top:.9rem}
+.texto-corpo strong{color:var(--azul-prussia);font-weight:600}
+.texto-lume{font-family:var(--fonte-corpo-lume);font-size:.93rem;line-height:1.8;color:var(--texto-claro-suave)}
+.marca-slot{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;position:relative}
+.marca-slot img{width:auto;object-fit:contain}
+.marca-fallback{display:none;align-items:center;justify-content:center;font-family:var(--fonte-editorial);font-weight:700;color:var(--azul-prussia);border:1px solid var(--ouro-filete);background-color:rgba(182,154,103,.08);letter-spacing:.05em}
+.marca-slot.sem-imagem img{display:none}
+.marca-slot.sem-imagem .marca-fallback{display:flex}
+.inicio-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(1.75rem,4.5vw,4rem);align-items:center;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.inicio-hero__nome{font-family:var(--fonte-editorial);font-weight:700;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.05;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-prussia);margin-top:.9rem}
+.inicio-hero__divisor{width:72px;height:1px;background-color:var(--ouro-envelhecido);margin-block:1.25rem}
+.inicio-hero__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:clamp(1.15rem,2.2vw,1.7rem);color:var(--azul-prussia);margin-bottom:1.2rem}
+.inicio-hero__texto{font-size:.95rem;line-height:1.78;color:var(--texto-secundario);max-width:58ch;margin-bottom:1.75rem}
+.inicio-hero__acoes{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn-inst{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.85rem 1.3rem;font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--azul-prussia);color:var(--papel-quente);background-color:var(--azul-prussia);transition:background-color var(--t-rapida),border-color var(--t-rapida),color var(--t-rapida),transform var(--t-rapida),box-shadow var(--t-rapida);min-height:44px}
+.btn-inst:hover{background-color:var(--azul-profundo);border-color:var(--azul-profundo);transform:translateY(-2px);box-shadow:0 10px 22px rgba(27,54,93,.18)}
+.btn-inst--sec{background-color:transparent;color:var(--azul-prussia)}
+.btn-inst--sec:hover{background-color:var(--azul-prussia);color:var(--papel-quente)}
+.inicio-hero__emblema{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(1.35rem,3vw,2.25rem);border:1px solid var(--papel-borda);background-color:rgba(255,255,255,.55);position:relative}
+.inicio-hero__emblema::before,.inicio-hero__emblema::after{content:"";position:absolute;width:13px;height:13px;border-color:var(--ouro-envelhecido);border-style:solid;pointer-events:none;transition:width var(--t-media),height var(--t-media)}
+.inicio-hero__emblema::before{top:-1px;left:-1px;border-width:2px 0 0 2px}
+.inicio-hero__emblema::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+.inicio-hero__emblema:hover::before,.inicio-hero__emblema:hover::after{width:20px;height:20px}
+.inicio-hero__brasao{width:clamp(130px,18vw,190px)}
+.inicio-hero__brasao img,.inicio-hero__brasao .marca-fallback{width:100%;aspect-ratio:4/5;padding:6px}
+.inicio-hero__brasao .marca-fallback{font-size:2rem}
+.inicio-hero__legenda{margin-top:1.2rem;text-align:center;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--azul-prussia);border-top:1px solid var(--papel-borda);padding-top:.9rem;width:100%}
+.inicio-hero__legenda em{display:block;font-family:var(--fonte-editorial);font-size:.86rem;color:var(--azul-prussia);margin-top:.2rem;text-transform:none;letter-spacing:0}
+.pilares-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--papel-borda);background-color:#fff}
+.pilar-atalho{padding:1.5rem 1.5rem 1.65rem;border-right:1px solid var(--papel-borda);display:flex;flex-direction:column;gap:.4rem;position:relative;transition:background-color var(--t-media)}
+.pilar-atalho:last-child{border-right:none}
+.pilar-atalho::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background-color:var(--ouro-envelhecido);transform:scaleX(0);transform-origin:left;transition:transform var(--t-media)}
+.pilar-atalho:hover{background-color:var(--papel-quente)}
+.pilar-atalho:hover::after{transform:scaleX(1)}
+.pilar-atalho__codigo{font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro-envelhecido)}
+.pilar-atalho__titulo{font-family:var(--fonte-editorial);font-size:1.08rem;font-weight:600;color:var(--azul-prussia)}
+.pilar-atalho__desc{font-size:.8rem;line-height:1.6;color:var(--texto-secundario)}
+.pilar-atalho__seta{margin-top:.6rem;font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--azul-prussia)}
+.grid-duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.75rem,4.5vw,4rem);align-items:start}
+.destaque-editorial{font-family:var(--fonte-editorial);font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.5;color:var(--azul-prussia);margin-bottom:1.15rem}
+.matriz-editorial{background-color:var(--papel-quente);border:1px solid var(--papel-borda);padding:clamp(1.25rem,2.8vw,1.9rem);min-width:0}
+.matriz-editorial__titulo{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--azul-prussia);padding-bottom:.8rem;margin-bottom:1.1rem;border-bottom:1px solid var(--papel-borda);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.matriz-lista{list-style:none;display:grid;gap:.95rem}
+.matriz-item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.85rem;align-items:start;padding-bottom:.95rem;border-bottom:1px dashed rgba(27,54,93,.18)}
+.matriz-item:last-child{border-bottom:none;padding-bottom:0}
+.matriz-item__tag{font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.2rem .42rem;border:1px solid var(--azul-prussia);color:var(--azul-prussia);margin-top:.15rem;white-space:nowrap}
+.matriz-item__tag--ouro{border-color:var(--ouro-envelhecido);color:#8C7242}
+.matriz-item__titulo{font-family:var(--fonte-editorial);font-size:.98rem;font-weight:600;color:var(--azul-prussia);line-height:1.3}
+.matriz-item__desc{font-size:.79rem;color:var(--texto-secundario);margin-top:.22rem;line-height:1.55}
+.controles-editoriais{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.8rem}
+.filtros-categorias{display:flex;flex-wrap:wrap;gap:.4rem}
+.filtro-btn{font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.5rem .8rem;border:1px solid var(--papel-borda-forte);color:var(--azul-prussia);background-color:transparent;transition:background-color var(--t-rapida),color var(--t-rapida),border-color var(--t-rapida),transform var(--t-rapida);min-height:38px}
+.filtro-btn:hover{transform:translateY(-1px);border-color:var(--azul-prussia)}
+.filtro-btn[aria-pressed="true"]{background-color:var(--azul-prussia);color:var(--papel-quente);border-color:var(--azul-prussia)}
+.filtro-btn--lume[aria-pressed="true"]{background-color:var(--carvao);border-color:var(--carvao)}
+.busca-editorial{display:flex;align-items:center;border-bottom:1px solid var(--papel-borda-forte);min-width:220px;padding-bottom:.3rem;transition:border-color var(--t-rapida)}
+.busca-editorial:focus-within{border-bottom-color:var(--ouro-envelhecido)}
+.busca-editorial input{width:100%;border:none;background:transparent;font-size:.8rem;padding:.3rem .15rem;color:var(--carvao);min-height:34px}
+.busca-editorial input::placeholder{color:var(--cinza-tecnico);font-size:.76rem}
+.estado-vazio{border:1px solid var(--papel-borda);background-color:var(--papel-quente);padding:clamp(1.8rem,4.5vw,3.25rem) clamp(1.2rem,3.5vw,2.75rem)}
+.estado-vazio__grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(1.5rem,3.5vw,2.25rem);align-items:center}
+.estado-vazio__selo{display:inline-block;font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--azul-prussia);border:1px solid var(--ouro-envelhecido);padding:.22rem .5rem;margin-bottom:.9rem}
+.estado-vazio__titulo{font-family:var(--fonte-editorial);font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--azul-prussia);margin-bottom:.7rem;line-height:1.25}
+.estado-vazio__texto{font-size:.88rem;line-height:1.7;color:var(--texto-secundario);max-width:54ch}
+.estado-vazio__esquema{border-left:1px solid var(--papel-borda-forte);padding-left:1.5rem;font-size:.76rem;color:var(--texto-secundario)}
+.estado-vazio__esquema-titulo{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--azul-prussia);margin-bottom:.6rem}
+.estado-vazio__lista{list-style:none;display:grid;gap:.4rem}
+.estado-vazio__lista li{display:flex;justify-content:space-between;gap:.7rem;padding-bottom:.32rem;border-bottom:1px dotted rgba(27,54,93,.18)}
+.estado-vazio__lista code{font-family:'Montserrat',monospace;font-size:.68rem;font-weight:600;color:var(--azul-prussia);white-space:nowrap}
+.publicacoes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem}
+.cartao-publicacao{border:1px solid var(--papel-borda);background-color:#fff;padding:1.5rem;display:flex;flex-direction:column;gap:.75rem;transition:border-color var(--t-media),transform var(--t-media),box-shadow var(--t-media)}
+.cartao-publicacao:hover{border-color:var(--azul-prussia);transform:translateY(-3px);box-shadow:0 14px 30px rgba(27,54,93,.09)}
+.cartao-publicacao__meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;font-size:.64rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--azul-prussia)}
+.cartao-publicacao__codigo{color:var(--cinza-tecnico);font-weight:500}
+.cartao-publicacao__titulo{font-family:var(--fonte-editorial);font-size:1.2rem;line-height:1.3;color:var(--azul-prussia)}
+.cartao-publicacao__resumo{font-size:.86rem;color:var(--texto-secundario);flex-grow:1}
+.cartao-publicacao__rodape{padding-top:.75rem;border-top:1px solid var(--papel-borda);display:flex;justify-content:space-between;align-items:center;gap:.7rem;font-size:.72rem;color:var(--azul-prussia);font-weight:600}
+.lume-view{background-color:var(--carvao);color:var(--papel-quente);border-radius:0;padding:clamp(2rem,4.5vw,3.5rem) clamp(1.35rem,3.5vw,2.75rem);position:relative;border:1px solid var(--carvao-borda)}
+.lume-view::before{content:"";position:absolute;inset:0;border:1px solid var(--ouro-filete);pointer-events:none;opacity:.35}
+.lume-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(1.75rem,5vw,4rem);align-items:center}
+.lume-marca-bloco{display:flex;flex-direction:column;gap:1.5rem;min-width:0}
+.lume-assinatura{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.lume-simbolo{width:clamp(78px,11vw,116px)}
+.lume-simbolo img,.lume-simbolo .marca-fallback{width:100%;aspect-ratio:1/1;object-fit:contain}
+.lume-simbolo .marca-fallback{color:#fff;border-color:var(--ouro-filete);background-color:rgba(255,255,255,.05);font-size:1.2rem}
+.lume-assinatura__texto{display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.lume-assinatura__nome{font-family:var(--fonte-institucional);font-size:clamp(1.5rem,2.8vw,1.9rem);font-weight:700;letter-spacing:.14em;color:#fff;line-height:1}
+.lume-assinatura__unidade{font-size:.64rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-envelhecido);margin-top:.2rem;line-height:1.5}
+.lume-leituras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;border-top:1px solid var(--carvao-borda);border-bottom:1px solid var(--carvao-borda);padding-block:1.1rem}
+.lume-leitura__item{display:flex;flex-direction:column;gap:.25rem}
+.lume-leitura__titulo{font-size:.64rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro-envelhecido)}
+.lume-leitura__desc{font-family:var(--fonte-corpo-lume);font-size:.74rem;line-height:1.5;color:var(--texto-claro-suave)}
+.lume-conteudo__titulo{font-family:var(--fonte-institucional);font-weight:700;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.2;color:#fff;margin-top:.6rem;margin-bottom:.95rem}
+.lume-conteudo__texto{margin-bottom:1.05rem}
+.lume-categorias{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.65rem;margin-block:1.4rem}
+.lume-categoria{border:1px solid var(--carvao-borda);background-color:rgba(255,255,255,.03);padding:.75rem .85rem;display:flex;flex-direction:column;gap:.2rem;transition:border-color var(--t-media),background-color var(--t-media),transform var(--t-media)}
+.lume-categoria:hover{border-color:var(--ouro-filete);background-color:rgba(182,154,103,.08);transform:translateY(-2px)}
+.lume-categoria__codigo{font-size:.58rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-envelhecido)}
+.lume-categoria__nome{font-family:var(--fonte-institucional);font-size:.82rem;font-weight:600;color:#fff}
+.lume-categoria__desc{font-family:var(--fonte-corpo-lume);font-size:.71rem;color:var(--cinza-tecnico)}
+.btn-lume{display:inline-flex;align-items:center;gap:.55rem;padding:.82rem 1.25rem;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background-color:var(--azul-prussia);color:#fff;border:1px solid var(--ouro-filete);transition:background-color var(--t-rapida),color var(--t-rapida),border-color var(--t-rapida),transform var(--t-rapida);min-height:44px}
+.btn-lume:hover{background-color:#fff;color:var(--carvao);border-color:#fff;transform:translateY(-2px)}
+.snid-painel{border:1px solid var(--papel-borda);background-color:var(--papel-quente);padding:clamp(1.15rem,2.8vw,2rem);margin-bottom:1.5rem}
+.snid-filtros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem;align-items:end}
+.campo-grupo{display:flex;flex-direction:column;gap:.3rem;min-width:0}
+.campo-grupo label{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--azul-prussia)}
+.campo-controle{width:100%;padding:.6rem .7rem;border:1px solid var(--papel-borda-forte);background-color:#fff;font-size:.8rem;color:var(--carvao);min-height:42px;transition:border-color var(--t-rapida),box-shadow var(--t-rapida);-webkit-appearance:none;appearance:none}
+.campo-controle:focus{border-color:var(--ouro-envelhecido);box-shadow:0 0 0 3px rgba(182,154,103,.16);outline:none}
+select.campo-controle{background-image:linear-gradient(45deg,transparent 50%,var(--azul-prussia) 50%),linear-gradient(135deg,var(--azul-prussia) 50%,transparent 50%);background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:1.9rem}
+.snid-analisador{margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--papel-borda);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.9rem}
+.snid-exemplos{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.7rem;color:var(--texto-secundario)}
+.snid-chip{font-family:var(--fonte-institucional);font-size:.64rem;font-weight:600;padding:.28rem .5rem;border:1px solid var(--papel-borda-forte);background-color:#fff;color:var(--azul-prussia);transition:background-color var(--t-rapida),color var(--t-rapida),transform var(--t-rapida);min-height:30px}
+.snid-chip:hover{background-color:var(--azul-prussia);color:var(--papel-quente);transform:translateY(-1px)}
+.snid-resultado-parse{font-size:.72rem;color:var(--azul-prussia);background-color:rgba(27,54,93,.06);border-left:2px solid var(--ouro-envelhecido);padding:.45rem .7rem;display:none}
+.snid-resultado-parse.visivel{display:block;animation:entrarView 320ms var(--ease) both}
+.tabela-doc-wrapper{border:1px solid var(--papel-borda);background-color:#fff;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tabela-doc{width:100%;min-width:600px;border-collapse:collapse;text-align:left;font-size:.8rem}
+.tabela-doc th{background-color:var(--azul-prussia);color:var(--papel-quente);font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:.8rem .95rem;white-space:nowrap}
+.tabela-doc td{padding:.95rem;border-bottom:1px solid var(--papel-borda);color:var(--texto-secundario);vertical-align:top}
+.tabela-doc tbody tr{transition:background-color var(--t-rapida)}
+.tabela-doc tbody tr:hover{background-color:var(--papel-quente)}
+.tabela-doc tr:last-child td{border-bottom:none}
+.doc-vazio-celula{text-align:center;padding:2.5rem 1.1rem!important;background-color:var(--papel-quente)}
+.doc-vazio-titulo{font-family:var(--fonte-editorial);font-size:1.15rem;color:var(--azul-prussia);margin-bottom:.45rem}
+.doc-vazio-texto{font-size:.82rem;color:var(--texto-secundario);max-width:54ch;margin-inline:auto}
+.principios-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.principio-card{border-top:2px solid var(--azul-prussia);background-color:var(--papel-quente);padding:1.2rem;border-left:1px solid var(--papel-borda);border-right:1px solid var(--papel-borda);border-bottom:1px solid var(--papel-borda);transition:transform var(--t-media),border-top-color var(--t-media),box-shadow var(--t-media)}
+.principio-card:hover{transform:translateY(-3px);border-top-color:var(--ouro-envelhecido);box-shadow:0 12px 24px rgba(27,54,93,.08)}
+.principio-card__num{font-family:var(--fonte-editorial);font-size:.8rem;color:var(--ouro-envelhecido);margin-bottom:.35rem}
+.principio-card__titulo{font-family:var(--fonte-editorial);font-size:1.02rem;font-weight:600;color:var(--azul-prussia);margin-bottom:.4rem}
+.principio-card__texto{font-size:.78rem;line-height:1.6;color:var(--texto-secundario)}
+.nota-institucional{margin-top:2rem;padding:1.1rem 1.3rem;border-left:3px solid var(--ouro-envelhecido);background-color:var(--papel-quente);font-size:.82rem;color:var(--texto-secundario)}
+.rodape{background-color:var(--azul-profundo);color:var(--papel-quente);border-top:3px solid var(--ouro-envelhecido);padding:2.5rem 0 1.75rem;margin-top:auto}
+.rodape__inner{max-width:var(--largura-container);margin-inline:auto;padding-inline:clamp(1.1rem,3.5vw,2.6rem)}
+.rodape__base{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;padding-top:1.3rem;border-top:1px solid var(--carvao-borda);font-size:.68rem;color:var(--cinza-tecnico);letter-spacing:.06em}
+.rodape__aviso{text-transform:uppercase;font-size:.6rem;letter-spacing:.14em}
+.rodape__links{display:flex;flex-wrap:wrap;gap:1rem;font-size:.72rem;color:var(--texto-claro-suave);margin-bottom:.9rem}
+.rodape__links a:hover{color:#fff}
+.rodape__identidade{display:flex;align-items:center;gap:.8rem;margin-bottom:1rem;flex-wrap:wrap}
+.rodape__brasao{width:40px;height:48px}
+.rodape__brasao img,.rodape__brasao .marca-fallback{width:100%;height:100%;object-fit:contain}
+.rodape__brasao .marca-fallback{color:#fff;border-color:var(--ouro-filete);background-color:rgba(255,255,255,.05)}
+.rodape__nome{font-family:var(--fonte-editorial);font-size:.9rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff}
+.rodape__slogan{font-family:var(--fonte-editorial);font-style:italic;font-size:.76rem;color:var(--ouro-envelhecido)}
+.rodape__desc{font-size:.76rem;line-height:1.65;color:var(--texto-claro-suave);max-width:62ch}
+.overlay{position:fixed;inset:0;background-color:rgba(18,37,66,.55);backdrop-filter:blur(2px);z-index:1100;opacity:0;visibility:hidden;transition:opacity var(--t-media),visibility var(--t-media)}
+.overlay.ativo{opacity:1;visibility:visible}
+@media (max-width:1080px){:root{--largura-sidebar:260px}.principios-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.snid-filtros{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.sidebar{position:fixed;top:0;left:0;bottom:0;width:min(84vw,320px);transform:translateX(-100%);transition:transform 380ms var(--ease);box-shadow:0 0 40px rgba(0,0,0,.35)}.sidebar.aberta{transform:translateX(0)}.menu-toggle{display:inline-flex}.inicio-hero,.grid-duas,.lume-grid,.estado-vazio__grid{grid-template-columns:minmax(0,1fr)}.inicio-hero__emblema{max-width:380px;margin-inline:auto;width:100%}.pilares-grid{grid-template-columns:minmax(0,1fr)}.pilar-atalho{border-right:none;border-bottom:1px solid var(--papel-borda)}.pilar-atalho:last-child{border-bottom:none}.estado-vazio__esquema{border-left:none;border-top:1px solid var(--papel-borda);padding-left:0;padding-top:1.25rem}}
+@media (max-width:640px){:root{--altura-topbar:58px}.topbar__tag{display:none}.view__cabecalho{flex-direction:column;align-items:flex-start;gap:.6rem}.controles-editoriais{align-items:stretch}.busca-editorial{min-width:100%}.lume-leituras{grid-template-columns:minmax(0,1fr);gap:.75rem}.snid-filtros{grid-template-columns:minmax(0,1fr)}.principios-grid{grid-template-columns:minmax(0,1fr)}.inicio-hero__acoes{flex-direction:column;align-items:stretch}.btn-inst{width:100%}.btn-lume{width:100%;justify-content:center}.rodape__base{flex-direction:column;align-items:flex-start;gap:.5rem}.breadcrumb{font-size:.62rem}}
+@media (max-width:400px){.inicio-hero__nome{font-size:1.7rem;letter-spacing:.06em}.filtros-categorias{gap:.3rem}.filtro-btn{font-size:.6rem;padding:.45rem .6rem}}
+@media (hover:none) and (pointer:coarse){.sidebar__link{padding-block:.85rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.view{animation:none!important}.progresso-leitura{display:none}}
+@media print{.sidebar,.topbar,.overlay{display:none!important}.app{display:block}.view{display:block!important;page-break-after:always}}
+</style>
+</head>
+<body>
+<a href="#conteudo" class="skip-link">Pular para o conteúdo principal</a>
+<div class="app">
+<aside class="sidebar" id="sidebar" aria-label="Menu institucional">
+<a href="#/inicio" class="sidebar__marca" aria-label="Colegiado Vereda — Início">
+<span class="marca-slot sidebar__brasao"><img src="patch/vereda/vereda-branca.png" alt="" width="44" height="54" decoding="async"><span class="marca-fallback" aria-hidden="true">CV</span></span>
+<span class="sidebar__marca-texto"><span class="sidebar__nome">Colegiado Vereda</span><span class="sidebar__slogan">O amanhã será obra nossa.</span></span>
+</a>
+<div class="sidebar__secao-titulo">Navegação</div>
+<nav class="sidebar__nav" aria-label="Seções do portal">
+<a href="#/inicio" class="sidebar__link" data-view-link="inicio"><span class="sidebar__link-num">01</span><span>Início</span></a>
+<a href="#/instituicao" class="sidebar__link" data-view-link="instituicao"><span class="sidebar__link-num">02</span><span>A Instituição</span></a>
+<a href="#/publicacoes" class="sidebar__link" data-view-link="publicacoes"><span class="sidebar__link-num">03</span><span>Publicações</span></a>
+<a href="#/lume" class="sidebar__link" data-view-link="lume"><span class="sidebar__link-num">04</span><span>Auditoria Lume</span></a>
+<a href="#/biblioteca" class="sidebar__link" data-view-link="biblioteca"><span class="sidebar__link-num">05</span><span>Biblioteca Documental</span></a>
+<a href="#/historia" class="sidebar__link" data-view-link="historia"><span class="sidebar__link-num">06</span><span>História e Institucionalidade</span></a>
+</nav>
+<div class="sidebar__lume">
+<div class="sidebar__lume-topo">
+<span class="marca-slot sidebar__lume-simbolo"><img src="patch/lume/lume-branca.png" alt="" width="34" height="34" loading="lazy" decoding="async"><span class="marca-fallback" aria-hidden="true">LU</span></span>
+<span class="sidebar__lume-nome">LUME</span>
+</div>
+<div class="sidebar__lume-unidade">Unidade Técnica de Investigação, Auditoria, Inteligência e Diagnóstico</div>
+<a href="#/lume" class="sidebar__lume-link" data-view-link="lume">Conhecer o núcleo →</a>
+</div>
+<div class="sidebar__rodape-info">Sistema Documental SNID-V<br>Prefixos VRD · LUM · VLU</div>
+</aside>
+<div class="overlay" id="overlay" aria-hidden="true"></div>
+<div class="principal">
+<header class="topbar" id="topbar">
+<div class="topbar__inner">
+<div class="topbar__esquerda">
+<button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="sidebar"><span class="menu-toggle__icone" aria-hidden="true"><span></span><span></span><span></span></span><span>Menu</span></button>
+<nav class="breadcrumb" aria-label="Localização"><span class="breadcrumb__raiz">Colegiado Vereda</span><span class="breadcrumb__sep" aria-hidden="true">/</span><span class="breadcrumb__atual" id="breadcrumb-atual">Início</span></nav>
+</div>
+<div class="topbar__direita"><span class="topbar__tag">Portal Institucional · SNID-V</span></div>
+</div>
+<div class="progresso-leitura" id="progresso" aria-hidden="true"></div>
+</header>
+<main class="views" id="conteudo">
+<section class="view ativa" id="view-inicio" data-view="inicio" data-titulo="Início">
+<div class="view__inner">
+<div class="inicio-hero">
+<div>
+<span class="rotulo">Portal Institucional Oficial</span>
+<h1 class="inicio-hero__nome">Colegiado Vereda</h1>
+<div class="inicio-hero__divisor" aria-hidden="true"></div>
+<p class="inicio-hero__slogan">O amanhã será obra nossa.</p>
+<p class="inicio-hero__texto">Instituição dedicada ao pensamento, à formulação de ideias, à produção intelectual e à atuação pública. Estrutura autônoma de reflexão crítica, princípios declarados e clareza documental, integrada tecnicamente à Auditoria Lume.</p>
+<div class="inicio-hero__acoes">
+<a href="#/instituicao" class="btn-inst" data-view-link="instituicao">Conhecer a Instituição</a>
+<a href="#/publicacoes" class="btn-inst btn-inst--sec" data-view-link="publicacoes">Publicações e Acervo</a>
+</div>
+</div>
+<div class="inicio-hero__emblema">
+<div class="marca-slot inicio-hero__brasao"><img src="patch/vereda/vereda-principal.png" alt="Brasão oficial do Colegiado Vereda." width="380" height="475" decoding="async" fetchpriority="high"><span class="marca-fallback" aria-hidden="true">CV</span></div>
+<div class="inicio-hero__legenda">Brasão Oficial · Colegiado Vereda<em>O amanhã será obra nossa.</em></div>
+</div>
+</div>
+<div class="pilares-grid">
+<a href="#/instituicao" class="pilar-atalho" data-view-link="instituicao"><span class="pilar-atalho__codigo">Prefixo VRD</span><span class="pilar-atalho__titulo">Colegiado Vereda</span><span class="pilar-atalho__desc">Concepção institucional, formulação de ideias, posicionamentos oficiais, princípios e atuação pública.</span><span class="pilar-atalho__seta">Explorar →</span></a>
+<a href="#/lume" class="pilar-atalho" data-view-link="lume"><span class="pilar-atalho__codigo">Prefixo LUM</span><span class="pilar-atalho__titulo">Auditoria Lume</span><span class="pilar-atalho__desc">Núcleo técnico integrado de investigação, pesquisa, análise, estudos, relatórios e pareceres.</span><span class="pilar-atalho__seta">Explorar →</span></a>
+<a href="#/biblioteca" class="pilar-atalho" data-view-link="biblioteca"><span class="pilar-atalho__codigo">Prefixo VLU · SNID-V</span><span class="pilar-atalho__titulo">Atuação Conjunta e Registro</span><span class="pilar-atalho__desc">Documentos normativos conjuntos, rastreabilidade documental e distinção rigorosa entre voz institucional e produção técnica.</span><span class="pilar-atalho__seta">Explorar →</span></a>
+</div>
+</div>
+</section>
+<section class="view" id="view-instituicao" data-view="instituicao" data-titulo="A Instituição">
+<div class="view__inner">
+<div class="view__cabecalho"><div><span class="rotulo">02 · Apresentação Institucional</span><h1 class="view__titulo">Uma instituição, muitas ideias.</h1></div><span class="view__indice">VRD · LUM</span></div>
+<div class="grid-duas">
+<div>
+<p class="destaque-editorial">O Colegiado Vereda constitui-se como espaço permanente de formulação de ideias, reflexão crítica, produção intelectual e atuação pública.</p>
+<p class="texto-corpo">Sua finalidade é organizar o pensamento de maneira clara, rigorosa e verificável, distinguindo com precisão o debate de opiniões, os posicionamentos oficiais da instituição e a produção técnica especializada.</p>
+<p class="texto-corpo">Para assegurar essa clareza, a Vereda opera em estrutura integrada com a <strong>Auditoria Lume</strong>, núcleo técnico responsável pela investigação, sistematização de evidências e elaboração de estudos e pareceres. Ambas as estruturas preservam suas atribuições e identidades próprias, atuando de forma colaborativa e transparente.</p>
+</div>
+<aside class="matriz-editorial" aria-label="Distinção editorial das publicações">
+<div class="matriz-editorial__titulo"><span>Hierarquia Editorial e Distinção de Vozes</span><span>SNID-V</span></div>
+<ul class="matriz-lista">
+<li class="matriz-item"><span class="matriz-item__tag">Opinião / Artigo</span><div><div class="matriz-item__titulo">Manifestação Intelectual Individual</div><p class="matriz-item__desc">Ensaios, artigos, opiniões e reflexões assinadas por autores individuais. Expressam a elaboração própria de quem escreve, sem vincular oficialmente o Colegiado.</p></div></li>
+<li class="matriz-item"><span class="matriz-item__tag matriz-item__tag--ouro">VRD-POS</span><div><div class="matriz-item__titulo">Posicionamento Institucional Oficial</div><p class="matriz-item__desc">Pronunciamentos deliberados pelo Colegiado Vereda. Representam a voz institucional pública e os princípios formalmente adotados.</p></div></li>
+<li class="matriz-item"><span class="matriz-item__tag">LUM-REL / PAR</span><div><div class="matriz-item__titulo">Produção Técnica da Auditoria Lume</div><p class="matriz-item__desc">Relatórios, estudos, pareceres, notas técnicas e cadernos de auditoria. Produção metódica, técnica e probatória do núcleo Lume.</p></div></li>
+<li class="matriz-item"><span class="matriz-item__tag">VRD / VLU</span><div><div class="matriz-item__titulo">Documentos Normativos e Conjuntos</div><p class="matriz-item__desc">Leis, resoluções, atos e comunicados institucionais que organizam o funcionamento e o registro histórico da estrutura.</p></div></li>
+</ul>
+</aside>
+</div>
+</div>
+</section>
+<section class="view" id="view-publicacoes" data-view="publicacoes" data-titulo="Publicações">
+<div class="view__inner">
+<div class="view__cabecalho"><div><span class="rotulo">03 · Acervo Editorial</span><h1 class="view__titulo">Publicações recentes</h1></div><span class="view__indice">PREFIXO-CATEGORIA-ANO-SEQUENCIAL</span></div>
+<div class="controles-editoriais">
+<div class="filtros-categorias" role="group" aria-label="Filtrar publicações por categoria">
+<button type="button" class="filtro-btn" data-categoria="todas" aria-pressed="true">Todas</button>
+<button type="button" class="filtro-btn" data-categoria="ENSAIOS" aria-pressed="false">Ensaios</button>
+<button type="button" class="filtro-btn" data-categoria="ARTIGOS" aria-pressed="false">Artigos</button>
+<button type="button" class="filtro-btn" data-categoria="OPINIOES" aria-pressed="false">Opiniões</button>
+<button type="button" class="filtro-btn" data-categoria="POSICIONAMENTOS" aria-pressed="false">Posicionamentos</button>
+<button type="button" class="filtro-btn" data-categoria="REFLEXOES" aria-pressed="false">Reflexões</button>
+<button type="button" class="filtro-btn filtro-btn--lume" data-categoria="LUME" aria-pressed="false">Produção Lume</button>
+</div>
+<div class="busca-editorial"><label for="busca-publicacao" class="sr-only">Buscar nas publicações</label><input type="search" id="busca-publicacao" placeholder="Buscar por título, autoria ou código SNID-V…" autocomplete="off"></div>
+</div>
+<div id="publicacoes-container" aria-live="polite">
+<div class="estado-vazio" id="estado-vazio-publicacoes">
+<div class="estado-vazio__grid">
+<div>
+<span class="estado-vazio__selo">Acervo em Estruturação</span>
+<h2 class="estado-vazio__titulo" id="vazio-titulo">Nenhuma publicação cadastrada neste momento.</h2>
+<p class="estado-vazio__texto" id="vazio-texto">Este portal está preparado para receber e indexar ensaios, artigos, opiniões, reflexões, posicionamentos institucionais e produção técnica da Auditoria Lume. Não são exibidos documentos ou códigos simulados: cada registro surge somente após sua formalização oficial no Sistema de Numeração e Identificação Documental (SNID-V).</p>
+</div>
+<div class="estado-vazio__esquema">
+<div class="estado-vazio__esquema-titulo">Categorias e Prefixos Oficiais</div>
+<ul class="estado-vazio__lista">
+<li><span>Ensaios</span><code>VRD-ENS-AAAA-000</code></li>
+<li><span>Artigos</span><code>VRD-ART-AAAA-000</code></li>
+<li><span>Opiniões</span><code>VRD-OPI-AAAA-000</code></li>
+<li><span>Posicionamentos</span><code>VRD-POS-AAAA-000</code></li>
+<li><span>Reflexões</span><code>VRD-REF-AAAA-000</code></li>
+<li><span>Relatórios Lume</span><code>LUM-REL-AAAA-000</code></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="view" id="view-lume" data-view="lume" data-titulo="Auditoria Lume">
+<div class="view__inner">
+<div class="view__cabecalho"><div><span class="rotulo">04 · Núcleo Técnico Integrado</span><h1 class="view__titulo">Auditoria Lume</h1></div><span class="view__indice">LUM</span></div>
+<div class="lume-view">
+<div class="lume-grid">
+<div class="lume-marca-bloco">
+<div class="lume-assinatura">
+<div class="marca-slot lume-simbolo"><img src="patch/lume/lume-simbolo.png" alt="Símbolo oficial da Auditoria Lume." width="240" height="240" loading="lazy" decoding="async"><span class="marca-fallback" aria-hidden="true">LUME</span></div>
+<div class="lume-assinatura__texto"><span class="lume-assinatura__nome">LUME</span><span class="lume-assinatura__unidade">Unidade Técnica de Investigação, Auditoria, Inteligência e Diagnóstico</span></div>
+</div>
+<div class="lume-leituras">
+<div class="lume-leitura__item"><span class="lume-leitura__titulo">O plano</span><span class="lume-leitura__desc">Um quadrado de precisão, a estrutura visível e declarada.</span></div>
+<div class="lume-leitura__item"><span class="lume-leitura__titulo">A revelação</span><span class="lume-leitura__desc">O recuo do plano que torna legível a forma oculta.</span></div>
+<div class="lume-leitura__item"><span class="lume-leitura__titulo">O núcleo</span><span class="lume-leitura__desc">Um único ponto de luz, em ouro: o critério excepcional.</span></div>
+</div>
+</div>
+<div class="lume-conteudo">
+<span class="rotulo rotulo--claro">Núcleo Técnico Integrado</span>
+<h2 class="lume-conteudo__titulo">Investigação, método e clareza técnica</h2>
+<p class="texto-lume lume-conteudo__texto">A <strong>Auditoria Lume</strong> é o núcleo técnico integrado ao Colegiado Vereda, dedicado à investigação, pesquisa, análise, sistematização e produção de conhecimento técnico-institucional.</p>
+<p class="texto-lume lume-conteudo__texto">Atua em colaboração direta com a concepção institucional da Vereda, mantendo identidade própria, método declarado e rigor na documentação de evidências, achados e recomendações. Não constitui entidade externa ou concorrente: integra a mesma arquitetura institucional.</p>
+<div class="lume-categorias" aria-label="Categorias de produção da Auditoria Lume">
+<div class="lume-categoria"><span class="lume-categoria__codigo">LUM-REL</span><span class="lume-categoria__nome">Relatórios</span><span class="lume-categoria__desc">Auditorias e diagnósticos técnicos</span></div>
+<div class="lume-categoria"><span class="lume-categoria__codigo">LUM-EST</span><span class="lume-categoria__nome">Estudos</span><span class="lume-categoria__desc">Pesquisa e sistematização</span></div>
+<div class="lume-categoria"><span class="lume-categoria__codigo">LUM-PAR</span><span class="lume-categoria__nome">Pareceres</span><span class="lume-categoria__desc">Análise técnica fundamentada</span></div>
+<div class="lume-categoria"><span class="lume-categoria__codigo">LUM-NOT</span><span class="lume-categoria__nome">Notas técnicas</span><span class="lume-categoria__desc">Esclarecimentos objetivos</span></div>
+<div class="lume-categoria"><span class="lume-categoria__codigo">LUM-CAD</span><span class="lume-categoria__nome">Cadernos de auditoria</span><span class="lume-categoria__desc">Métodos e registros de campo</span></div>
+</div>
+<a href="#/publicacoes" class="btn-lume" id="link-publicacoes-lume" data-view-link="publicacoes">Acessar publicações da Lume</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="view" id="view-biblioteca" data-view="biblioteca" data-titulo="Biblioteca Documental">
+<div class="view__inner">
+<div class="view__cabecalho"><div><span class="rotulo">05 · Sistema Documental</span><h1 class="view__titulo">Biblioteca documental</h1></div><span class="view__indice">SNID-V</span></div>
+<p class="texto-corpo" style="margin-bottom:1.6rem">Acesso organizado aos documentos institucionais do Colegiado Vereda, da Auditoria Lume e dos atos conjuntos, regidos pelo Sistema de Numeração e Identificação Documental (<strong>SNID-V</strong>), no padrão <code style="font-family:Montserrat,monospace;font-size:.85em">PREFIXO-CATEGORIA-ANO-SEQUENCIAL</code>.</p>
+<div class="snid-painel">
+<div class="snid-filtros">
+<div class="campo-grupo"><label for="filtro-prefixo">Prefixo Institucional</label><select id="filtro-prefixo" class="campo-controle"><option value="">Todos os prefixos</option><option value="VRD">VRD · Colegiado Vereda</option><option value="LUM">LUM · Auditoria Lume</option><option value="VLU">VLU · Documentos Conjuntos</option></select></div>
+<div class="campo-grupo"><label for="filtro-categoria-doc">Categoria Documental</label><select id="filtro-categoria-doc" class="campo-controle"><option value="">Todas as categorias</option><option value="LEI">Leis (VRD-LEI)</option><option value="RES">Resoluções (VRD-RES)</option><option value="ATO">Atos (VRD-ATO / VLU-ATO)</option><option value="COM">Comunicados (VRD-COM)</option><option value="DOC">Documentos Conjuntos (VLU-DOC)</option><option value="HIS">Registros Históricos (VRD-HIS)</option><option value="REL">Relatórios Lume (LUM-REL)</option><option value="PAR">Pareceres Lume (LUM-PAR)</option></select></div>
+<div class="campo-grupo"><label for="filtro-ano">Ano de Referência</label><select id="filtro-ano" class="campo-controle"><option value="">Todos os anos</option><option value="2026">2026</option></select></div>
+<div class="campo-grupo"><label for="filtro-identificador">Identificador ou Termo</label><input type="search" id="filtro-identificador" class="campo-controle" placeholder="Ex.: VRD-LEI-2026-001"></div>
+</div>
+<div class="snid-analisador">
+<div class="snid-exemplos"><span>Estrutura SNID-V:</span>
+<button type="button" class="snid-chip" data-snid-exemplo="VRD-LEI-2026-001">VRD-LEI-2026-001</button>
+<button type="button" class="snid-chip" data-snid-exemplo="VRD-RES-2026-001">VRD-RES-2026-001</button>
+<button type="button" class="snid-chip" data-snid-exemplo="VRD-ENS-2026-001">VRD-ENS-2026-001</button>
+<button type="button" class="snid-chip" data-snid-exemplo="LUM-REL-2026-001">LUM-REL-2026-001</button>
+<button type="button" class="snid-chip" data-snid-exemplo="VLU-ATO-2026-001">VLU-ATO-2026-001</button>
+</div>
+<div class="snid-resultado-parse" id="snid-parse-resultado" aria-live="polite"></div>
+</div>
+</div>
+<div class="tabela-doc-wrapper">
+<table class="tabela-doc">
+<thead><tr><th scope="col">Identificador SNID-V</th><th scope="col">Categoria</th><th scope="col">Ano</th><th scope="col">Natureza / Ementa</th><th scope="col">Acesso</th></tr></thead>
+<tbody id="corpo-tabela-documentos"><tr><td colspan="5" class="doc-vazio-celula"><div class="doc-vazio-titulo">Nenhum documento normativo publicado no índice.</div><p class="doc-vazio-texto">Os filtros de prefixo, categoria, ano e identificador estão ativos para consulta imediata assim que os primeiros atos oficiais forem registrados no repositório. Nenhum código ou documento fictício foi inserido.</p></td></tr></tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="view" id="view-historia" data-view="historia" data-titulo="História e Institucionalidade">
+<div class="view__inner">
+<div class="view__cabecalho"><div><span class="rotulo">06 · História e Institucionalidade</span><h1 class="view__titulo">Origem, princípios e organização</h1></div><span class="view__indice">ÁREA INSTITUCIONAL</span></div>
+<div class="grid-duas">
+<div>
+<h2 class="subtitulo-editorial" style="margin-bottom:.8rem">Origem e Propósito</h2>
+<p class="texto-corpo">O Colegiado Vereda nasce da necessidade de constituir um espaço permanente e independente de elaboração intelectual, formulação de ideias e atuação pública comprometida com a clareza e o interesse coletivo.</p>
+<p class="texto-corpo">Sua trajetória institucional se constrói sobre o registro documental rigoroso: os marcos históricos, datas e atos oficiais são incorporados exclusivamente à medida de sua formalização pública no acervo institucional.</p>
+</div>
+<div>
+<h2 class="subtitulo-editorial" style="margin-bottom:.8rem">Estrutura de Colaboração com a Lume</h2>
+<p class="texto-corpo">A organização institucional articula duas dimensões complementares: a concepção política e intelectual (<strong>Vereda</strong>) e a verificação técnica e metodológica (<strong>Auditoria Lume</strong>).</p>
+<p class="texto-corpo">Enquanto a Vereda delibera princípios, posicionamentos e diretrizes públicas, a Lume examina fatos, sistematiza dados e produz relatórios, estudos e pareceres com método declarado. Os documentos conjuntos recebem o prefixo <strong>VLU</strong>, preservando a rastreabilidade entre ambas as esferas.</p>
+</div>
+</div>
+<div class="principios-grid" aria-label="Princípios do Colegiado Vereda">
+<div class="principio-card"><div class="principio-card__num">I</div><h3 class="principio-card__titulo">Clareza</h3><p class="principio-card__texto">Linguagem precisa, exposição compreensível e distinção nítida entre fatos, interpretações e posicionamentos.</p></div>
+<div class="principio-card"><div class="principio-card__num">II</div><h3 class="principio-card__titulo">Rigor</h3><p class="principio-card__texto">Compromisso com a fundamentação, o método e a verificabilidade em toda produção intelectual ou técnica.</p></div>
+<div class="principio-card"><div class="principio-card__num">III</div><h3 class="principio-card__titulo">Independência</h3><p class="principio-card__texto">Autonomia crítica na formulação de ideias e na atuação pública, sem subordinação a interesses particulares.</p></div>
+<div class="principio-card"><div class="principio-card__num">IV</div><h3 class="principio-card__titulo">Rastreabilidade</h3><p class="principio-card__texto">Identificação documental sistemática pelo SNID-V e preservação da memória institucional.</p></div>
+</div>
+<div class="nota-institucional"><strong>Nota sobre registros históricos:</strong> em conformidade com a diretriz editorial do portal, não são antecipadas datas de fundação, realizações ou códigos documentais ainda não formalizados. O acervo histórico será incorporado progressivamente na Biblioteca Documental.</div>
+</div>
+</section>
+</main>
+<footer class="rodape">
+<div class="rodape__inner">
+<div class="rodape__identidade">
+<span class="marca-slot rodape__brasao"><img src="patch/vereda/vereda-branca.png" alt="" width="40" height="48" loading="lazy" decoding="async"><span class="marca-fallback" aria-hidden="true">CV</span></span>
+<div><div class="rodape__nome">Colegiado Vereda</div><div class="rodape__slogan">O amanhã será obra nossa.</div></div>
+</div>
+<p class="rodape__desc">Instituição de pensamento, formulação de ideias, produção intelectual e atuação pública. Estrutura integrada à Unidade Técnica de Investigação, Auditoria, Inteligência e Diagnóstico.</p>
+<div class="rodape__links" style="margin-top:1.1rem">
+<a href="#/instituicao" data-view-link="instituicao">A Instituição</a>
+<a href="#/publicacoes" data-view-link="publicacoes">Publicações</a>
+<a href="#/lume" data-view-link="lume">Auditoria Lume</a>
+<a href="#/biblioteca" data-view-link="biblioteca">Biblioteca Documental</a>
+<a href="#/historia" data-view-link="historia">História</a>
+<a href="https://github.com/noahcodeur/colegiado-vereda" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+</div>
+<div class="rodape__base">
+<div>© <span id="ano-atual">2026</span> Colegiado Vereda · Todos os direitos reservados.</div>
+<div class="rodape__aviso">Documento institucional · Sistema SNID-V · Prefixos VRD / LUM / VLU</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+<script>
+(function(){'use strict';
+var anoEl=document.getElementById('ano-atual');if(anoEl)anoEl.textContent=String(new Date().getFullYear());
+document.querySelectorAll('.marca-slot img').forEach(function(img){function falhar(){var slot=img.closest('.marca-slot');if(slot)slot.classList.add('sem-imagem')}if(img.complete&&img.naturalWidth===0)falhar();img.addEventListener('error',falhar)});
+var VIEWS_VALIDAS=['inicio','instituicao','publicacoes','lume','biblioteca','historia'];
+var views=document.querySelectorAll('.view');
+var linksSidebar=document.querySelectorAll('.sidebar__link[data-view-link]');
+var linksView=document.querySelectorAll('[data-view-link]');
+var breadcrumbAtual=document.getElementById('breadcrumb-atual');
+var sidebar=document.getElementById('sidebar');
+var overlay=document.getElementById('overlay');
+var menuToggle=document.getElementById('menu-toggle');
+function viewAtualDoHash(){var hash=window.location.hash||'';var m=/^#\/([a-z0-9-]+)/i.exec(hash);if(m&&VIEWS_VALIDAS.indexOf(m[1])!==-1)return m[1];return 'inicio'}
+function mostrarView(id,atualizarHash){if(VIEWS_VALIDAS.indexOf(id)===-1)id='inicio';views.forEach(function(v){var ativa=v.getAttribute('data-view')===id;v.classList.toggle('ativa',ativa)});linksSidebar.forEach(function(l){if(l.getAttribute('data-view-link')===id){l.setAttribute('aria-current','page')}else{l.removeAttribute('aria-current')}});var viewAtivaEl=document.querySelector('.view.ativa');if(breadcrumbAtual&&viewAtivaEl){breadcrumbAtual.textContent=viewAtivaEl.getAttribute('data-titulo')||''}if(viewAtivaEl){var titulo=viewAtivaEl.getAttribute('data-titulo')||'Portal';document.title=titulo+' · Colegiado Vereda'}if(atualizarHash!==false){var novoHash='#/'+id;if(window.location.hash!==novoHash){history.replaceState(null,'',novoHash)}}window.scrollTo({top:0,behavior:'auto'});setTimeout(aoRolar,0);fecharMenu()}
+function fecharMenu(){if(sidebar)sidebar.classList.remove('aberta');if(overlay)overlay.classList.remove('ativo');if(menuToggle)menuToggle.setAttribute('aria-expanded','false')}
+function abrirMenu(){if(sidebar)sidebar.classList.add('aberta');if(overlay)overlay.classList.add('ativo');if(menuToggle)menuToggle.setAttribute('aria-expanded','true')}
+linksView.forEach(function(link){link.addEventListener('click',function(e){var id=link.getAttribute('data-view-link');if(!id||VIEWS_VALIDAS.indexOf(id)===-1)return;e.preventDefault();mostrarView(id,true)})});
+window.addEventListener('hashchange',function(){mostrarView(viewAtualDoHash(),false)});
+mostrarView(viewAtualDoHash(),true);
+if(menuToggle){menuToggle.addEventListener('click',function(){var aberto=menuToggle.getAttribute('aria-expanded')==='true';if(aberto)fecharMenu();else abrirMenu()})}
+if(overlay){overlay.addEventListener('click',fecharMenu)}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fecharMenu()});
+var progresso=document.getElementById('progresso');
+var topbar=document.getElementById('topbar');
+var ticking=false;
+function aoRolar(){var y=window.scrollY||window.pageYOffset||0;var alturaTotal=document.documentElement.scrollHeight-window.innerHeight;var proporcao=alturaTotal>0?Math.min(y/alturaTotal,1):0;if(progresso)progresso.style.transform='scaleX('+proporcao+')';if(topbar)topbar.classList.toggle('rolado',y>8);ticking=false}
+window.addEventListener('scroll',function(){if(!ticking){ticking=true;window.requestAnimationFrame(aoRolar)}},{passive:true});
+aoRolar();
+var PUBLICACOES_OFICIAIS=[];
+var DOCUMENTOS_OFICIAIS=[];
+var publicacoesContainer=document.getElementById('publicacoes-container');
+var estadoVazio=document.getElementById('estado-vazio-publicacoes');
+var vazioTitulo=document.getElementById('vazio-titulo');
+var vazioTexto=document.getElementById('vazio-texto');
+var botoesCategoria=document.querySelectorAll('.filtro-btn[data-categoria]');
+var inputBuscaPub=document.getElementById('busca-publicacao');
+var TITULO_VAZIO_PADRAO=vazioTitulo?vazioTitulo.textContent:'';
+var TEXTO_VAZIO_PADRAO=vazioTexto?vazioTexto.textContent:'';
+var categoriaAtiva='todas';
+var termoBuscaPub='';
+function escaparHTML(texto){return String(texto==null?'':texto).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+function renderizarPublicacoes(){if(!publicacoesContainer)return;var filtradas=PUBLICACOES_OFICIAIS.filter(function(item){var okCategoria=categoriaAtiva==='todas'||item.categoria===categoriaAtiva||(categoriaAtiva==='LUME'&&item.prefixo==='LUM');var alvo=((item.titulo||'')+' '+(item.identificador||'')+' '+(item.autoria||'')+' '+(item.resumo||'')).toLowerCase();var okBusca=!termoBuscaPub||alvo.indexOf(termoBuscaPub)!==-1;return okCategoria&&okBusca});if(filtradas.length===0){var filtroAtivo=categoriaAtiva!=='todas'||termoBuscaPub.length>0;if(vazioTitulo){vazioTitulo.textContent=filtroAtivo?'Nenhum registro corresponde ao filtro selecionado.':TITULO_VAZIO_PADRAO}if(vazioTexto){vazioTexto.textContent=filtroAtivo?'Ajuste a categoria ou o termo de busca. O acervo exibirá apenas publicações efetivamente formalizadas no SNID-V.':TEXTO_VAZIO_PADRAO}publicacoesContainer.innerHTML='';if(estadoVazio)publicacoesContainer.appendChild(estadoVazio);return}var grade=document.createElement('div');grade.className='publicacoes-grid';filtradas.forEach(function(pub){var artigo=document.createElement('article');artigo.className='cartao-publicacao';artigo.innerHTML='<div class="cartao-publicacao__meta"><span>'+escaparHTML(pub.categoriaNome||pub.categoria)+'</span><span class="cartao-publicacao__codigo">'+escaparHTML(pub.identificador)+'</span></div><h3 class="cartao-publicacao__titulo">'+escaparHTML(pub.titulo)+'</h3><p class="cartao-publicacao__resumo">'+escaparHTML(pub.resumo)+'</p><div class="cartao-publicacao__rodape"><span>'+escaparHTML(pub.autoria)+' · '+escaparHTML(pub.data)+'</span><a href="'+escaparHTML(pub.link||'#/publicacoes')+'">Ler integralmente →</a></div>';grade.appendChild(artigo)});publicacoesContainer.innerHTML='';publicacoesContainer.appendChild(grade)}
+if(botoesCategoria.length){botoesCategoria.forEach(function(btn){btn.addEventListener('click',function(){botoesCategoria.forEach(function(b){b.setAttribute('aria-pressed','false')});btn.setAttribute('aria-pressed','true');categoriaAtiva=btn.getAttribute('data-categoria')||'todas';renderizarPublicacoes()})})}
+if(inputBuscaPub){inputBuscaPub.addEventListener('input',function(e){termoBuscaPub=e.target.value.trim().toLowerCase();renderizarPublicacoes()})}
+var linkPublicacoesLume=document.getElementById('link-publicacoes-lume');
+if(linkPublicacoesLume){linkPublicacoesLume.addEventListener('click',function(){var btnLume=document.querySelector('.filtro-btn[data-categoria="LUME"]');if(btnLume)btnLume.click()})}
+var filtroPrefixo=document.getElementById('filtro-prefixo');
+var filtroCategoriaDoc=document.getElementById('filtro-categoria-doc');
+var filtroAno=document.getElementById('filtro-ano');
+var filtroIdentificador=document.getElementById('filtro-identificador');
+var corpoTabelaDocs=document.getElementById('corpo-tabela-documentos');
+var parseResultado=document.getElementById('snid-parse-resultado');
+var chipsSnid=document.querySelectorAll('.snid-chip[data-snid-exemplo]');
+var MAPA_PREFIXOS={VRD:'Colegiado Vereda',LUM:'Auditoria Lume',VLU:'Documentos Conjuntos (Vereda + Lume)'};
+var MAPA_CATEGORIAS_SNID={LEI:'Lei Institucional',RES:'Resolução',ATO:'Ato Normativo / Administrativo',COM:'Comunicado Oficial',DOC:'Documento Conjunto',HIS:'Registro Histórico',ENS:'Ensaio',ART:'Artigo',OPI:'Opinião',POS:'Posicionamento Institucional',REF:'Reflexão',REL:'Relatório Técnico (Lume)',EST:'Estudo Técnico (Lume)',PAR:'Parecer Técnico (Lume)',NOT:'Nota Técnica (Lume)',CAD:'Caderno de Auditoria (Lume)'};
+function analisarCodigoSNID(codigo){var limpo=codigo.trim().toUpperCase();var regex=/^(VRD|LUM|VLU)-([A-Z]{3})-(\d{4})-(\d{3})$/;var match=regex.exec(limpo);if(!match){return{valido:false,mensagem:'Formato fora do padrão SNID-V. Use PREFIXO-CATEGORIA-ANO-SEQUENCIAL (ex.: VRD-LEI-2026-001).'}}var prefixo=match[1];var categoria=match[2];var ano=match[3];var sequencial=match[4];var orgao=MAPA_PREFIXOS[prefixo]||'Prefixo não reconhecido';var tipo=MAPA_CATEGORIAS_SNID[categoria]||'Categoria não catalogada';return{valido:true,mensagem:'SNID-V válido · '+orgao+' · '+tipo+' · Exercício '+ano+' · Sequencial '+sequencial}}
+function atualizarTabelaDocumentos(){if(!corpoTabelaDocs)return;var prefixo=filtroPrefixo?filtroPrefixo.value:'';var categoria=filtroCategoriaDoc?filtroCategoriaDoc.value:'';var ano=filtroAno?filtroAno.value:'';var termo=filtroIdentificador?filtroIdentificador.value.trim().toLowerCase():'';if(termo&&parseResultado){var analise=analisarCodigoSNID(termo);parseResultado.textContent=analise.mensagem;parseResultado.classList.add('visivel')}else if(parseResultado){parseResultado.classList.remove('visivel')}var encontrados=DOCUMENTOS_OFICIAIS.filter(function(doc){var okPrefixo=!prefixo||doc.prefixo===prefixo;var okCategoria=!categoria||doc.categoria===categoria;var okAno=!ano||String(doc.ano)===String(ano);var alvo=(doc.identificador+' '+doc.ementa).toLowerCase();var okTermo=!termo||alvo.indexOf(termo)!==-1;return okPrefixo&&okCategoria&&okAno&&okTermo});if(encontrados.length===0){corpoTabelaDocs.innerHTML='<tr><td colspan="5" class="doc-vazio-celula"><div class="doc-vazio-titulo">Nenhum documento normativo publicado no índice.</div><p class="doc-vazio-texto">Os filtros de prefixo, categoria, ano e identificador estão ativos para consulta imediata assim que os primeiros atos oficiais forem registrados no repositório. Nenhum código ou documento fictício foi inserido.</p></td></tr>';return}corpoTabelaDocs.innerHTML=encontrados.map(function(doc){return'<tr><td><strong>'+escaparHTML(doc.identificador)+'</strong></td><td>'+escaparHTML(doc.categoriaNome)+'</td><td>'+escaparHTML(doc.ano)+'</td><td>'+escaparHTML(doc.ementa)+'</td><td><a href="'+escaparHTML(doc.link||'#/biblioteca')+'">Acessar →</a></td></tr>'}).join('')}
+[filtroPrefixo,filtroCategoriaDoc,filtroAno,filtroIdentificador].forEach(function(el){if(el){el.addEventListener('input',atualizarTabelaDocumentos);el.addEventListener('change',atualizarTabelaDocumentos)}});
+chipsSnid.forEach(function(chip){chip.addEventListener('click',function(){var exemplo=chip.getAttribute('data-snid-exemplo')||'';if(filtroIdentificador)filtroIdentificador.value=exemplo;var analise=analisarCodigoSNID(exemplo);if(parseResultado){parseResultado.textContent=analise.mensagem;parseResultado.classList.add('visivel')}atualizarTabelaDocumentos()})});
+})();
+</script>
+</body>
+</html>
